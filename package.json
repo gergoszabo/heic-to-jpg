@@ -1,0 +1,14 @@
+{
+  "name": "heic-to-jpg",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:wasm": "cd wasm && wasm-pack build --target web --out-dir pkg",
+    "build": "npm run build:wasm && vite build",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

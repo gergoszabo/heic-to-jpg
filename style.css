@@ -1,0 +1,42 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+main { width: min(640px, 100%); }
+#drop-zone {
+  border: 2px dashed #888;
+  border-radius: 12px;
+  padding: 3rem 1rem;
+  text-align: center;
+  transition: background 0.15s, border-color 0.15s;
+}
+#drop-zone.dragging {
+  border-color: #4a9eff;
+  background: rgba(74, 158, 255, 0.08);
+}
+#status { min-height: 1.5em; color: #666; }
+#toasts {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.toast {
+  background: #b3261e;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  animation: fade-out 4s forwards;
+}
+@keyframes fade-out {
+  0%, 80% { opacity: 1; }
+  100% { opacity: 0; }
+}
